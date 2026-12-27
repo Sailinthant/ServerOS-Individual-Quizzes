@@ -1,19 +1,35 @@
-# Server OS — Individual Quiz Resubmissions
+# Server Operating Systems
+### Individual Quiz Submissions & Resubmissions
 
-**Student:** Sai Lin Thant Maung  
-**Student ID:** 6705140073  
-**University:** Siam University
+| Student information | Details |
+| :--- | :--- |
+| Name | Sai Lin Thant Maung |
+| Student ID | 6705140073 |
+| University | Siam University |
+| Submission deadline | 28 December 2026, 11:59 PM (Thailand time) |
 
-## Uploaded PDF files
+## Individual submissions
 
-- `Lab1-Resubmission-6705140073.pdf` — original Linux users, groups and SSH submission.
-- `DHCP-Resubmission-6705140073.pdf` — original DHCP configuration submission.
-- `Lab11-Cron-Resubmission-6705140073.pdf` — Lab 11 cron answer draft in PDF form.
+| No. | Topic | PDF |
+| :---: | :--- | :--- |
+| 01 | Linux users, groups, permissions and SSH | [Resubmission](Lab1-Resubmission-6705140073.pdf) |
+| 02 | DHCP server configuration | [Resubmission](DHCP-Resubmission-6705140073.pdf) |
+| 03 | DNS lookup and resolution | [Resubmission](DNS-Lookup-Resubmission-6705140073.pdf) |
+| 04 | Apache2 web server — KillerCoda | [Resubmission](Apache2-KillerCoda-Resubmission-6705140073.pdf) |
+| 05 | Cron scheduling — Lab 11 | [Resubmission (answer draft)](Lab11-Cron-Resubmission-6705140073.pdf) |
 
-## Important
+## Supporting practical evidence
 
-These are individual study/submission records. The Lab 11 PDF is a review draft; please check against the original assignment before final submission. The Lab 1 and DHCP PDFs reproduce previously submitted evidence, rather than claiming a new practical run.
+- [DHCP KillerCoda screenshots](DHCP-KillerCoda-Evidence-6705140073.pdf)
+- [Original Lab 1 terminal log](lab1_submission_6705140073.txt)
+- [Original DHCP terminal log](dhcp_submission_6705140073.txt)
 
-Additional DNS, Apache and KillerCoda screenshots are being organized as separate PDF reports and are **not** currently uploaded to this repository. Group midterm evidence belongs in the separate group repository only if the instructor accepts it as a quiz.
+## Group work — separate from individual quizzes
 
-All resubmissions are marked in their filenames. Deadline: December 28, 2026 at 11:59 PM Thailand time.
+[Midterm DNS/DHCP group evidence](Midterm-DNS-DHCP-Group-Evidence-6705140073.pdf) is retained for reference, subject to instructor eligibility. See the [StressFree group repository](https://github.com/Sailinthant/ServerOS-Group-Quizzes).
+
+---
+
+The practical evidence documents preserve previous lab results and screenshots; they do not represent new lab runs. The Cron answer draft should be reviewed against the original assignment.
+
+Thank you for reviewing my submissions.
