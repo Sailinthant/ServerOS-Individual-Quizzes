@@ -24,12 +24,3 @@
 - [Original Lab 1 terminal log](lab1_submission_6705140073.txt)
 - [Original DHCP terminal log](dhcp_submission_6705140073.txt)
 
-## Group work — separate from individual quizzes
-
-[Midterm DNS/DHCP group evidence](Midterm-DNS-DHCP-Group-Evidence-6705140073.pdf) is retained for reference, subject to instructor eligibility. See the [StressFree group repository](https://github.com/Sailinthant/ServerOS-Group-Quizzes).
-
----
-
-The practical evidence documents preserve previous lab results and screenshots; they do not represent new lab runs. The Cron answer draft should be reviewed against the original assignment.
-
-Thank you for reviewing my submissions.
