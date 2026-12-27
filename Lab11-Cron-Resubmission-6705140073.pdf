@@ -1,0 +1,168 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 4660 >>
+stream
+BT
+/F1 9 Tf
+1 0 0 1 47 770 Tm (Lab 11: Reading and Reasoning About Cron) Tj
+1 0 0 1 47 756 Tm (Student: Sai Lin Thant Maung | Student ID: 6705140073) Tj
+1 0 0 1 47 742 Tm (RESUBMISSION - Review draft based on original answers) Tj
+1 0 0 1 47 728 Tm () Tj
+1 0 0 1 47 714 Tm (Part A: Reading Schedules) Tj
+1 0 0 1 47 700 Tm (A1. The printed expression has six fields, while a standard Linux user crontab uses five, so it would) Tj
+1 0 0 1 47 686 Tm (not be a valid standard cron schedule as written. If the extra final asterisk is a typo and the) Tj
+1 0 0 1 47 672 Tm (intended expression is */7 * * * *, it runs every seven minutes within each hour: 00, 07, 14, and so) Tj
+1 0 0 1 47 658 Tm (on, up to 56. The gap is not always seven minutes across the hour boundary: 56 to the next hour's 00) Tj
+1 0 0 1 47 644 Tm (is four minutes.) Tj
+1 0 0 1 47 630 Tm (A2. * 2 * * * runs every minute during the 02:00 hour, so it runs 60 times per day. 0 2 * * * runs) Tj
+1 0 0 1 47 616 Tm (once per day at 02:00. If a backup takes four minutes, the first schedule can start another backup) Tj
+1 0 0 1 47 602 Tm (before the previous one finishes, while the second normally starts only once daily.) Tj
+1 0 0 1 47 588 Tm (A3. It runs at midnight on every Friday and on the 13th day of every month, not only when Friday is) Tj
+1 0 0 1 47 574 Tm (the 13th. In standard cron, when both day-of-month and day-of-week are restricted, either field may) Tj
+1 0 0 1 47 560 Tm (match; the fields work as an OR.) Tj
+1 0 0 1 47 546 Tm (A4. The 31st-day schedule can run seven times per year: January, March, May, July, August, October,) Tj
+1 0 0 1 47 532 Tm (and December. It never fires in February. Cron does not normally produce a special message simply) Tj
+1 0 0 1 47 518 Tm (because a date such as the 31st does not occur in a month.) Tj
+1 0 0 1 47 504 Tm (A5. @reboot runs when the system starts, while @daily is the daily schedule, usually midnight. If the) Tj
+1 0 0 1 47 490 Tm (server is off at midnight, cron does not automatically make up the missed daily run after boot. The) Tj
+1 0 0 1 47 476 Tm (lecture's anacron tool can handle periodic jobs that were missed while a machine was off.) Tj
+1 0 0 1 47 462 Tm () Tj
+1 0 0 1 47 448 Tm (Part B: A Crontab That Was Accepted but Does Not Work) Tj
+1 0 0 1 47 434 Tm (B1. Line 3 is valid as written: */5 in the minute field runs every five minutes, and df -h / reports) Tj
+1 0 0 1 47 420 Tm (disk usage for the root filesystem. Its output is appended to /var/log/labcron/disk-usage.log. This) Tj
+1 0 0 1 47 406 Tm (assumes the directory exists and root can write there.) Tj
+1 0 0 1 47 392 Tm (B2. Line 4 is in a root user crontab, where the username field should not be included. Cron treats) Tj
+1 0 0 1 47 378 Tm (root as the command and the script path as its argument, so the backup script will not run. The job) Tj
+1 0 0 1 47 364 Tm (may appear in the system CRON log as dispatched, while the "root: command not found" error is sent to) Tj
+1 0 0 1 47 350 Tm (cron's mail/output handling rather than the backup's own log.) Tj
+1 0 0 1 47 336 Tm (B3. With 2>&1 >> logfile, the shell first sends standard error to the original standard output, then) Tj
+1 0 0 1 47 322 Tm (redirects standard output to the file. Therefore normal output goes into the log, but errors do not;) Tj
+1 0 0 1 47 308 Tm (they remain with cron's captured output \(often email\), rather than being included in the log.) Tj
+1 0 0 1 47 294 Tm (Redirections are processed from left to right.) Tj
+1 0 0 1 47 280 Tm (B4. Line 6 uses >, which truncates rotate.log each time the job runs, leaving only the latest run's) Tj
+1 0 0 1 47 266 Tm (output. Change that one character to a second greater-than sign, >>, to append instead.) Tj
+1 0 0 1 47 252 Tm (B5. Line 7 runs tar at 04:00 and creates a date-named compressed archive of /srv/importantdata. The) Tj
+1 0 0 1 47 238 Tm (command is broadly valid, but tar can print a warning about removing the leading slash from an) Tj
+1 0 0 1 47 224 Tm (absolute source path; because output is not redirected, that message may go to cron's captured output) Tj
+1 0 0 1 47 210 Tm (rather than a dedicated job log.) Tj
+1 0 0 1 47 196 Tm (B6. They likely inserted the line using a shell command that contained an unquoted or double-quoted) Tj
+1 0 0 1 47 182 Tm ($\(date\), such as an echo command that writes the crontab text. The shell evaluated the command) Tj
+1 0 0 1 47 168 Tm (substitution at editing time, so the file now contains the literal November 2025 timestamp. Cron) Tj
+1 0 0 1 47 154 Tm (repeats that fixed text every two minutes; it does not update the date inside the quoted literal.) Tj
+1 0 0 1 47 140 Tm () Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4743 >>
+stream
+BT
+/F1 9 Tf
+1 0 0 1 47 770 Tm (Part C: Two Silent Failures) Tj
+1 0 0 1 47 756 Tm (C1. There are three independent problems. First, the filename disk.monitor contains a dot; cron) Tj
+1 0 0 1 47 742 Tm (implementations that restrict /etc/cron.d names to letters, digits, underscores, and hyphens may) Tj
+1 0 0 1 47 728 Tm (ignore it without a useful job-level message. Second, the file is group-writable \(-rw-rw-r--\), which) Tj
+1 0 0 1 47 714 Tm (is an insecure permission and can cause cron to reject it with a system-log warning. Third, /10 is not) Tj
+1 0 0 1 47 700 Tm (the intended step syntax; it should be */10. Once the file is being parsed, the invalid minute field) Tj
+1 0 0 1 47 686 Tm (can be reported in the system log. Because the earlier file-level issues can prevent parsing, fix the) Tj
+1 0 0 1 47 672 Tm (filename and permissions before testing the schedule.) Tj
+1 0 0 1 47 658 Tm (C2. logrotate is the one that runs: it has executable permission \(-rwxr-xr-x\) and a permitted name.) Tj
+1 0 0 1 47 644 Tm (cleanup-temp is skipped because it is not executable \(-rw-r--r--\). backup.sh is executable, but its) Tj
+1 0 0 1 47 630 Tm (filename contains a dot, which run-parts-style daily processing commonly excludes.) Tj
+1 0 0 1 47 616 Tm () Tj
+1 0 0 1 47 602 Tm (Part D: Diagnosis from Evidence) Tj
+1 0 0 1 47 588 Tm (D1. The repeated CRON entries at 09:00, 09:10, 09:20, and 09:30 prove cron is scheduling and) Tj
+1 0 0 1 47 574 Tm (dispatching report.sh; a stopped cron service or a schedule that never matches is therefore unlikely.) Tj
+1 0 0 1 47 560 Tm (Two likely explanations for the empty log are that the script writes its output to another location) Tj
+1 0 0 1 47 546 Tm (\(or redirects it internally\), or that it produces no standard output because it fails silently or has) Tj
+1 0 0 1 47 532 Tm (no output statements. Inspect the script's redirections, exit status, and error handling.) Tj
+1 0 0 1 47 518 Tm (D2. First, inspect the relevant user's crontab and the expected file in /etc/cron.d; this is quick and) Tj
+1 0 0 1 47 504 Tm (checks whether the job exists under the correct account. Second, check cron's service status and) Tj
+1 0 0 1 47 490 Tm (system logs, because a stopped or failing daemon affects many jobs. Third, validate the schedule and) Tj
+1 0 0 1 47 476 Tm (file format/permissions, especially for a system drop-in; this is still important but takes more) Tj
+1 0 0 1 47 462 Tm (detailed inspection. The order starts with the cheapest, most direct checks.) Tj
+1 0 0 1 47 448 Tm (D3. Check the command's environment and PATH first, and use absolute paths for external commands. Cron) Tj
+1 0 0 1 47 434 Tm (starts jobs with a minimal environment and often a different working directory from an interactive) Tj
+1 0 0 1 47 420 Tm (terminal, so a command that works in a terminal may not be found or may not find its input files when) Tj
+1 0 0 1 47 406 Tm (cron runs it.) Tj
+1 0 0 1 47 392 Tm () Tj
+1 0 0 1 47 378 Tm (Part E: Reading a Script) Tj
+1 0 0 1 47 364 Tm (E1. The log may incorrectly report "Backup successful." After tar fails, the next command is the echo) Tj
+1 0 0 1 47 350 Tm (on line 216. By the time the if checks $?, it holds the exit status of that successful echo, usually) Tj
+1 0 0 1 47 336 Tm (zero, not tar's failure status. This is more dangerous than no log because it gives the administrator) Tj
+1 0 0 1 47 322 Tm (false confidence that a backup exists.) Tj
+1 0 0 1 47 308 Tm (E2. ls -t lists the newest archive first, and tail -6 selects the last six entries, which are the six) Tj
+1 0 0 1 47 294 Tm (oldest archives out of ten. Those six are passed to rm and deleted. Four archives remain, the four) Tj
+1 0 0 1 47 280 Tm (newest, so the intended policy of keeping five does not hold.) Tj
+1 0 0 1 47 266 Tm () Tj
+1 0 0 1 47 252 Tm (Part F: Choosing the Right Mechanism) Tj
+1 0 0 1 47 238 Tm (F1. Use a file in /etc/cron.d/. A package can install and remove its own named schedule cleanly, and) Tj
+1 0 0 1 47 224 Tm (the file supports a username field for the account that should run the job. This is more suitable than) Tj
+1 0 0 1 47 210 Tm (putting package maintenance into an individual administrator's user crontab.) Tj
+1 0 0 1 47 196 Tm (F2. Use a user crontab. The schedule belongs only to the student and can run under their own account) Tj
+1 0 0 1 47 182 Tm (without changing system-wide configuration or affecting other users.) Tj
+1 0 0 1 47 168 Tm (F3. Use the at command to schedule a one-time run at 23:30 tonight. Unlike a recurring cron entry, the) Tj
+1 0 0 1 47 154 Tm (queued job is intended to run once rather than every night.) Tj
+1 0 0 1 47 140 Tm (F4. Use a systemd timer together with a service unit. The service can be configured not to start a) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1401 >>
+stream
+BT
+/F1 9 Tf
+1 0 0 1 47 770 Tm (second instance while it is already active, to retry after failure using service restart settings, and) Tj
+1 0 0 1 47 756 Tm (to send output to the journal for journalctl.) Tj
+1 0 0 1 47 742 Tm () Tj
+1 0 0 1 47 728 Tm (Part G: Judgement and Risk) Tj
+1 0 0 1 47 714 Tm (G1. Before production use, run a dry-run version without -delete and inspect exactly which files) Tj
+1 0 0 1 47 700 Tm (match; also check that the retention rule is approved and backups exist. 2>/dev/null hides) Tj
+1 0 0 1 47 686 Tm (permission-denied messages, so the administrator may not realise that some files were not deleted and) Tj
+1 0 0 1 47 672 Tm (the cleanup was incomplete.) Tj
+1 0 0 1 47 658 Tm (G2. 02:00 UTC is 09:00 in Bangkok \(UTC+7\). That is normal working time for many staff, so the) Tj
+1 0 0 1 47 644 Tm (assumption that this is a low-traffic period is not justified; the team should schedule using Bangkok) Tj
+1 0 0 1 47 630 Tm (local time or verify actual traffic patterns.) Tj
+1 0 0 1 47 616 Tm () Tj
+1 0 0 1 47 602 Tm (Part H: Reflection) Tj
+1 0 0 1 47 588 Tm (H1. I would fix the backup script so it saves the exit status of tar immediately, before running the) Tj
+1 0 0 1 47 574 Tm (logging command. This prevents the log from reporting a successful backup just because the later echo) Tj
+1 0 0 1 47 560 Tm (command succeeded, and makes failures easier to detect.) Tj
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000195 00000 n 
+0000000321 00000 n 
+0000005032 00000 n 
+0000005158 00000 n 
+0000009952 00000 n 
+0000010078 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+11530
+%%EOF
