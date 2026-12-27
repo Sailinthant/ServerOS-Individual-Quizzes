@@ -6,7 +6,7 @@
 | Name | Sai Lin Thant Maung |
 | Student ID | 6705140073 |
 | University | Siam University |
-| Submission deadline | 28 December 2026, 11:59 PM (Thailand time) |
+
 
 ## Individual submissions
 
