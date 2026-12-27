@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2883 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.08 0.20 0.35 rg 0 806 595 36 re f
+1.000 1.000 1.000 rg BT /F2 11 Tf 1 0 0 1 46 820 Tm (SIAM UNIVERSITY  /  SERVER OPERATING SYSTEMS) Tj ET
+0.080 0.200 0.350 rg BT /F2 22 Tf 1 0 0 1 46 776 Tm (LAB 04 | APACHE WEB SERVER) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 46 754 Tm (RESUBMISSION  -  Verified terminal evidence) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 740 m 549 740 l S
+0.350 0.400 0.470 rg BT /F2 9 Tf 1 0 0 1 46 711 Tm (STUDENT) Tj ET
+0.080 0.200 0.350 rg BT /F2 13 Tf 1 0 0 1 46 690 Tm (Sai Lin Thant Maung) Tj ET
+0.350 0.400 0.470 rg BT /F2 9 Tf 1 0 0 1 345 711 Tm (STUDENT ID) Tj ET
+0.080 0.200 0.350 rg BT /F2 13 Tf 1 0 0 1 345 690 Tm (6705140073) Tj ET
+0.350 0.400 0.470 rg BT /F1 10 Tf 1 0 0 1 46 647 Tm (Final check: 27 December 2026  |  14:31:39 UTC) Tj ET
+0.080 0.200 0.350 rg BT /F2 15 Tf 1 0 0 1 46 608 Tm (VALIDATED RESULTS) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 596 m 549 596 l S
+0.080 0.200 0.350 rg BT /F1 11 Tf 1 0 0 1 53 565 Tm (Apache2 service) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 376 565 Tm (active) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 547 m 549 547 l S
+0.080 0.200 0.350 rg BT /F1 11 Tf 1 0 0 1 53 519 Tm (Configuration check) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 376 519 Tm (Syntax OK) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 501 m 549 501 l S
+0.080 0.200 0.350 rg BT /F1 11 Tf 1 0 0 1 53 473 Tm (Default homepage) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 376 473 Tm (HTTP/1.1 200 OK) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 455 m 549 455 l S
+0.080 0.200 0.350 rg BT /F1 11 Tf 1 0 0 1 53 427 Tm (About page) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 376 427 Tm (HTTP/1.1 200 OK) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 409 m 549 409 l S
+0.080 0.200 0.350 rg BT /F1 11 Tf 1 0 0 1 53 381 Tm (Virtual host: site1.lab.local) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 376 381 Tm (HTTP/1.1 200 OK) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 363 m 549 363 l S
+0.080 0.200 0.350 rg BT /F1 11 Tf 1 0 0 1 53 335 Tm (Virtual host: site2.lab.local) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 376 335 Tm (HTTP/1.1 200 OK) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 317 m 549 317 l S
+0.080 0.200 0.350 rg BT /F2 13 Tf 1 0 0 1 46 255 Tm (SECURITY CONFIGURATION VERIFIED) Tj ET
+0.080 0.200 0.350 rg BT /F3 10 Tf 1 0 0 1 54 229 Tm (Server: Apache) Tj ET
+0.080 0.200 0.350 rg BT /F3 10 Tf 1 0 0 1 54 208 Tm (X-Content-Type-Options: nosniff) Tj ET
+0.080 0.200 0.350 rg BT /F3 10 Tf 1 0 0 1 54 187 Tm (X-Frame-Options: SAMEORIGIN) Tj ET
+0.080 0.200 0.350 rg BT /F3 10 Tf 1 0 0 1 54 166 Tm (X-XSS-Protection: 1; mode=block) Tj ET
+0.350 0.400 0.470 rg BT /F1 9 Tf 1 0 0 1 46 100 Tm (Evidence sourced from the student's December 27 terminal transcript.) Tj ET
+0.350 0.400 0.470 rg BT /F1 9 Tf 1 0 0 1 46 83 Tm (Tests shown are actual logged HTTP responses, not simulated results.) Tj ET
+0.350 0.400 0.470 rg BT /F1 9 Tf 1 0 0 1 512 36 Tm (1 / 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3095 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.08 0.20 0.35 rg 0 806 595 36 re f
+1.000 1.000 1.000 rg BT /F2 11 Tf 1 0 0 1 46 820 Tm (SIAM UNIVERSITY  /  SERVER OPERATING SYSTEMS) Tj ET
+0.080 0.200 0.350 rg BT /F2 22 Tf 1 0 0 1 46 776 Tm (LAB 04 | APACHE WEB SERVER) Tj ET
+0.050 0.470 0.320 rg BT /F2 11 Tf 1 0 0 1 46 754 Tm (RESUBMISSION  -  Verified terminal evidence) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 740 m 549 740 l S
+0.080 0.200 0.350 rg BT /F2 15 Tf 1 0 0 1 46 705 Tm (VIRTUAL HOST CONFIGURATION) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 692 m 549 692 l S
+0.080 0.200 0.350 rg BT /F1 10 Tf 1 0 0 1 54 667 Tm (Apache VirtualHost mapping \(apache2ctl -S\):) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 643 Tm (*:80 is a NameVirtualHost) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 623 Tm (default server localhost \(000-default.conf\)) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 603 Tm (port 80 namevhost site1.lab.local \(site1.conf\)) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 583 Tm (    alias www.site1.lab.local) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 563 Tm (port 80 namevhost site2.lab.local \(site2.conf\)) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 543 Tm (    alias www.site2.lab.local) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 523 Tm (ServerRoot: /etc/apache2) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 503 Tm (Main DocumentRoot: /var/www/html) Tj ET
+0.080 0.200 0.350 rg BT /F3 9 Tf 1 0 0 1 54 483 Tm (Run user: www-data) Tj ET
+0.080 0.200 0.350 rg BT /F2 15 Tf 1 0 0 1 46 430 Tm (TROUBLESHOOTING AND CORRECTIONS) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 416 m 549 416 l S
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 390 Tm (Earlier requests returned 403 Forbidden for about.html and two sites.) Tj ET
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 368 Tm (File permissions were corrected with chmod 644 / chmod 755.) Tj ET
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 346 Tm (Apache was reloaded, and both virtual hosts returned 200 OK.) Tj ET
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 324 Tm (The remaining about.html 403 was fixed using:) Tj ET
+0.080 0.200 0.350 rg BT /F3 9.4 Tf 1 0 0 1 54 302 Tm (    chmod 644 /var/www/html/about.html) Tj ET
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 280 Tm (After reload, its HTTP status changed to 200 OK.) Tj ET
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 258 Tm (Global ServerName localhost was configured to suppress FQDN warning.) Tj ET
+0.080 0.200 0.350 rg BT /F1 9.4 Tf 1 0 0 1 54 236 Tm (The final apache2ctl configtest returned Syntax OK.) Tj ET
+0.080 0.200 0.350 rg BT /F2 14 Tf 1 0 0 1 46 166 Tm (CONCLUSION) Tj ET
+0.83 0.87 0.92 RG 0.8 w 46 154 m 549 154 l S
+0.080 0.200 0.350 rg BT /F1 10 Tf 1 0 0 1 46 132 Tm (All four endpoints returned HTTP 200 in the final captured test.) Tj ET
+0.080 0.200 0.350 rg BT /F1 10 Tf 1 0 0 1 46 111 Tm (Apache2 remained active and configuration syntax was valid.) Tj ET
+0.350 0.400 0.470 rg BT /F1 9 Tf 1 0 0 1 46 85 Tm (Source: supplied KillerCoda terminal log, December 27, 2026.) Tj ET
+0.350 0.400 0.470 rg BT /F1 9 Tf 1 0 0 1 512 36 Tm (2 / 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000337 00000 n 
+0000003271 00000 n 
+0000003417 00000 n 
+0000006563 00000 n 
+0000006638 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6706
+%%EOF
